@@ -29,6 +29,7 @@ This experiment demonstrates DNS client-server communication using Python. The c
 
 Author
 
-Adithya goud
+Tharun
+
 
 
